@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawrence Mondal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="moving-timeline-dot">
+        <span class="dot-text">Learning never stops!</span>
+    </div>
+    <header id="main-header">
+    <div class="header-container">
+        <a href="#hero" class="logo">Lawrence Mondal</a>
+
+        <nav class="nav-desktop">
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects-wrapper" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button id="menu-toggle" aria-label="Open Menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+    </div>
+</header>
+
+<div id="mobile-menu">
+    <div class="mobile-menu-header">
+        <span class="logo">Lawrence Mondal</span>
+        <button id="menu-close" aria-label="Close Menu">&times;</button>
+    </div>
+    <nav class="nav-mobile">
+    <ul>
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li> <li><a href="#projects-wrapper" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+</nav>
+    <div class="mobile-menu-footer">
+        <p>Connect with me!</p>
+        <div class="social-links">
+             <a href="https://www.linkedin.com/in/lawrence-mondal/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+             <a href="https://github.com/023lawrence" target="_blank" rel="noopener noreferrer">GitHub</a>
+             <a href="mailto:lawrence.mondal24@gmail.com">Email</a>
+        </div>
+    </div>
+</div>
+
+    <main id="snap-container">
+        <section id="hero" class="snap-section">
+    <div class="hero-overlay"></div> 
+    
+    <div class="content-wrapper reveal-on-scroll">
+        <h1>Lawrence Mondal</h1>
+        <p>"In God we trust, all others must bring data."</p>
+        <a href="#contact" class="hero-button">Hello 👋</a>
+    </div>
+
+    <div class="hero-wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+        </svg>
+    </div>
+</section>
+
+        <section id="skills" class="snap-section">
+    <div class="skills-showcase-wrapper">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-showcase">
+
+            <div class="laptop-wrapper">
+                <img src="home-mac.png" class="laptop-frame" alt="A laptop frame">
+                <div class="laptop-content">
+                    
+                    <p class="skill-category-inset">Languages & Databases</p>
+                    <div class="skill-grid-inset">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="skill-icon" alt="Python" title="Python">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" class="skill-icon" alt="SQL" title="SQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" class="skill-icon" alt="MongoDB" title="MongoDB">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" class="skill-icon" alt="TypeScript" title="TypeScript">
+                    </div>
+
+                    <p class="skill-category-inset">Libraries & Frameworks</p>
+                    <div class="skill-grid-inset">
+                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" class="skill-icon" alt="Pandas" title="Pandas">
+                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" class="skill-icon" alt="Numpy" title="Numpy">
+                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" class="skill-icon" alt="TensorFlow" title="TensorFlow">
+                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" class="skill-icon" alt="Matplotlib" title="Matplotlib">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <p class="skills-tagline">'Turning data into insights and stories.'</p>
+    </div>
+
+    <div id="skills-marquee" class="marquee-wrapper">
+        <div class="marquee-row" id="marquee-row-1">
+            <span>Python &mdash;</span><span>SQL &mdash;</span><span>MongoDB &mdash;</span><span>TypeScript &mdash;</span><span>Tableau &mdash;</span><span>Data Management &mdash;</span>
+            <span>Python &mdash;</span><span>SQL &mdash;</span><span>MongoDB &mdash;</span><span>TypeScript &mdash;</span><span>Tableau &mdash;</span><span>Data Management &mdash;</span>
+        </div>
+        <div class="marquee-row" id="marquee-row-2">
+            <span>Pandas &mdash;</span><span>Numpy &mdash;</span><span>Scikit-learn &mdash;</span><span>TensorFlow &mdash;</span><span>NLP &mdash;</span><span>Matplotlib &mdash;</span><span>Strategic Planning &mdash;</span>
+            <span>Pandas &mdash;</span><span>Numpy &mdash;</span><span>Scikit-learn &mdash;</span><span>TensorFlow &mdash;</span><span>NLP &mdash;</span><span>Matplotlib &mdash;</span><span>Strategic Planning &mdash;</span>
+        </div>
+    </div>
+</section>
+
+        <section id="about" class="snap-section">
+             <div class="about-grid">
+                <div class="reveal-on-scroll"><img src="IMG-20231225-WA0030.jpg" alt="A person working on a laptop, representing data analysis work." class="about-image"></div>
+                <div class="reveal-on-scroll about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>Hey there! 👋 I'm Lawrence Mondal, a data enthusiast currently pursuing an M.Sc in Statistics and Data Science at SVKM'S NMIMS. With a background in Economics and Mathematics from the University of Delhi, I have a strong foundation for dissecting complex problems and uncovering data-driven solutions.</p>
+                    <p>I thrive on the challenge of transforming raw data into actionable insights and have hands-on experience in business analysis, machine learning, and data visualization. I'm passionate about leveraging technology to solve real-world challenges and continuously explore new tools and frameworks to enhance my skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="snap-section timeline-section timeline-right is-timeline">
+    <h2 class="section-title work-title reveal-on-scroll">Work Experience</h2>
+    <div class="timeline-line"></div>
+    <div class="timeline-grid-container">
+        <div class="timeline-content reveal-on-scroll">
+            <span class="timeline-date">January 2024 - April 2024</span>
+            <h3>Resilient Al Solutions</h3>
+            <p class="timeline-role">Business Analyst Intern</p>
+            <ul class="timeline-details">
+                <li>Led financial projects and streamlined data management, reducing processing time by 20%.</li>
+                <li>Maintained 100% quality standards in business intelligence reporting.</li>
+                <li>Produced 15+ comprehensive reports to communicate findings and recommendations.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+        <section id="experience" class="snap-section timeline-section timeline-left is-timeline">
+    <div class="timeline-line"></div>
+    <div class="timeline-grid-container">
+        <div class="timeline-content reveal-on-scroll">
+            <span class="timeline-date">July 2023 - October 2023</span>
+            <h3>Trainity (Ed-Tech)</h3>
+            <p class="timeline-role">Data Analytics Trainee</p>
+            <ul class="timeline-details">
+                <li>Analyzed 12 datasets to develop 7 data-driven projects.</li>
+                <li>Reduced call abandon rate to 10% from 30% by implementing a CX Analytics Initiative.</li>
+                <li>Utilized Pandas, NumPy, and advanced SQL to clean, manipulate, and analyze data.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+        <section id="projects-wrapper">
+            <div id="projects-sticky-container">
+                <h2 class="section-title reveal-on-scroll">Projects</h2>
+                <div class="projects-container">
+                    <div class="project-card-slot">
+                        <div class="project-card-h">
+                            <img src="https://placehold.co/600x400/1F2937/FFFFFF?text=ICC+Predictor" href="https://cricket-predictor-2023.streamlit.app"  class="project-image" alt="Project card for the ICC World Cup Predictor application.">
+                            <div class="card-content">
+                                <h3 class="card-title">ICC World Cup 2023 Predictor</h3>
+                                <p class="card-description">Score & Win % prediction using XGBoost. Achieved 81% accuracy.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-slot">
+                        <div class="project-card-h">
+                            <img src="https://placehold.co/600x400/1F2937/FFFFFF?text=Football+Analysis" href="https://fifa-eda-vxurqrarzj79appg43a2zsu.streamlit.app"class="project-image" alt="Project card for the International Football Analysis dashboard.">
+                            <div class="card-content">
+                                <h3 class="card-title">International Football Analysis</h3>
+                                <p class="card-description">EDA on 10k+ matches with Python & Plotly to find key performance indicators.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-slot">
+                        <div class="project-card-h">
+                            <img src="https://placehold.co/600x400/1F2937/FFFFFF?text=COVID-19+Dashboard" href="https://github.com/023lawrence/Covid-19-Analysis"class="project-image" alt="Project card for the interactive Covid-19 Data Analysis dashboard.">
+                            <div class="card-content">
+                                <h3 class="card-title">Covid-19 Data Analysis</h3>
+                                <p class="card-description">Interactive Tableau dashboards analyzing global COVID-19 datasets.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="snap-section">
+             <div class="achievements-wrapper reveal-on-scroll">
+                <h2 class="section-title">Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card"><img src="https://placehold.co/600x400/1F2937/FFFFFF?text=United+Airlines" class="achievement-image" alt="Achievement card for placing 3rd in the United Airlines SKYHACK hackathon."><div class="card-content"><h3>3rd Place in SKYHACK</h3><p>Data Analytics Hackathon by United Airlines.</p></div></div>
+                    <div class="achievement-card"><img src="https://placehold.co/600x400/1F2937/FFFFFF?text=FedEx+Hackathon" class="achievement-image" alt="Achievement card for being a finalist in the FedEx SMART Hackathon."><div class="card-content"><h3>FedEx SMART Hackathon Finalist</h3><p>Top 10 Teams at the national-level hackathon at IIT Madras.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="snap-section timeline-section timeline-right is-timeline bg-dark">
+            <h2 class="section-title reveal-on-scroll">Education</h2>
+            <div class="timeline-line-edu"></div>
+            <div class="timeline-grid-container">
+                <div class="timeline-content reveal-on-scroll">
+                    <span class="timeline-date-edu">2024 - 2026</span>
+                    <h3>SVKM'S NMIMS</h3>
+                    <p class="timeline-role">M.Sc in Statistics and Data Science</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="snap-section timeline-section timeline-left is-timeline bg-dark">
+            <div class="timeline-line-edu"></div>
+            <div class="timeline-grid-container">
+                <div class="timeline-content reveal-on-scroll">
+                    <span class="timeline-date-edu">2020 - 2023</span>
+                    <h3>University of Delhi</h3>
+                    <p class="timeline-role">B.A. in Economics and Mathematics</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="snap-section timeline-section timeline-right is-timeline bg-dark">
+            <div class="timeline-line-edu"></div>
+            <div class="timeline-grid-container">
+                <div class="timeline-content reveal-on-scroll">
+                <span class="timeline-date-edu">2018 - 2020</span>
+                <h3>Don Bosco School</h3>
+                <p class="timeline-role">Commerce w/ Mathematics (91%)</p>
+            </div>
+            </div>
+        </section>
+
+        <section id="contact" class="snap-section">
+            <div class="content-wrapper reveal-on-scroll">
+                <p class="contact-heading">Interested in my work?<br>Let's connect via <a href="mailto:lawrence.mondal24@gmail.com" class="font-bold underline">Email!</a></p>
+                <p class="contact-heading connect-links">
+                    You can also find me on <a href="https://www.linkedin.com/in/lawrence-mondal/" class="highlight" target="_blank" rel="noopener noreferrer">LinkedIn</a> and <a href="https://github.com/023lawrence" class="highlight" target="_blank" rel="noopener noreferrer">GitHub</a> ✨
+                </p>
+            </div>
+            <p class="copyright">&copy; <span id="copyright-year">2025</span> Lawrence Mondal</p>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
