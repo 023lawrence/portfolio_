@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 movingDot.style.pointerEvents = 'none';
             }
         }, {
-            threshold: 0.8, // Stricter threshold to prevent flickering on wrong sections
+            threshold: 0.8,
         });
         timelineSections.forEach(section => timelineObserver.observe(section));
     };
@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     document.querySelector(`.nav-link[href="#${id}"]`)?.classList.add('active');
                 }
             });
-        }, { rootMargin: '-50% 0px -50% 0px' }); // Activates when section is in the middle of the screen
+        }, { rootMargin: '-50% 0px -50% 0px' });
 
         sections.forEach(section => activeLinkObserver.observe(section));
     };
